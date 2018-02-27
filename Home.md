@@ -24,6 +24,16 @@ Secondary topics:
 * memory/object models
 * seff
 
+## Python specific
+
+- Should use python 3.x (http://python3statement.org/). Python for data analysis 2nd edition (Wes McKinneys Pandas book) also uses python3.
+
+## R specific
+
+How much do we want to teach Hadleyverse stuff vs. out-of-the-box R stuff?
+
+- ggplot at least is IMHO quite a lot better than the built-in plotting and widely used.
+
 # Outline
 
 The general idea is that we do the same workshop/session/lecture/whatever twice, once with R and once with Python. That allows us to reuse lecture materials for both courses and share improvements.
