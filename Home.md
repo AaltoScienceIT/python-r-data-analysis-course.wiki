@@ -3,7 +3,12 @@ Planning
 * No prerequisite for previous R use, but expect Python familiarity
 
 We do require some basic programming experience (say, equivalent to some hypothetical "Programming 101"), but it doesn't have to be specifically in R/Python.
-* 
+
+* Should focus on hands-on doing rather than lectures + separate exercise (see coderefinery approach)
+
+* Presentation technology bikeshedding
+
+If this were a Python only course, jupyter notebooks would be an obvious choice? But what about R users? jupyter isn't that popular there, R users tend to use Rstudio, which provides "Rmarkdown" documents which can be used to do similar "literate programming" stuff as jupyter notebooks.
 
 # Notes
 Key topics:
