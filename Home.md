@@ -43,6 +43,7 @@ The general idea is that we do the same workshop/session/lecture/whatever twice,
   - What does the course cover?
   - Data Frames
     - What kind of data structure is it? Compare to the other usual suspects, lists, dicts, N-d arrays.
+      - Special features: Categories, missing values
     - Useful for tabular data (CSV files, some similarities with RDBMS)
 
 ## Day 2
@@ -57,3 +58,16 @@ The general idea is that we do the same workshop/session/lecture/whatever twice,
 - Visualization with matplotlib & ggplot
   - Seaborn could be interesting too (statistics-focused layer on top of matplotlib), but I have no personal experience of it.
   - For matplotlib could cover tricks like using latex for rendering math for axis labels etc.
+
+
+# 3rd party resources for inspiration
+
+https://www.machinelearningplus.com/101-numpy-exercises-python/
+
+https://github.com/rougier/numpy-100/blob/master/100%20Numpy%20exercises.md (lots of overlap with first link above)
+
+https://pandas.pydata.org/pandas-docs/stable/cookbook.html
+
+https://github.com/ajcr/100-pandas-puzzles
+
+https://github.com/guipsamora/pandas_exercises
