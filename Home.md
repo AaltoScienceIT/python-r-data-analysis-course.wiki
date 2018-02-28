@@ -43,7 +43,7 @@ The general idea is that we do the same workshop/session/lecture/whatever twice,
   - What does the course cover?
   - Data Frames
     - What kind of data structure is it? Compare to the other usual suspects, lists, dicts, N-d arrays.
-      - Special features: Categories, missing values
+      - Special features: Categories/Factors, missing values
     - Useful for tabular data (CSV files, some similarities with RDBMS)
 
 ## Day 2
