@@ -45,8 +45,20 @@ The general idea is that we do the same workshop/session/lecture/whatever twice,
     - What kind of data structure is it? Compare to the other usual suspects, lists, dicts, N-d arrays.
       - Special features: Categories/Factors, missing values
     - Useful for tabular data (CSV files, some similarities with RDBMS)
-
+- Get people set up
+  - Start Rstudio / jupyter notebook session on node via slurm
+  - ssh keys (at least for R)
+- Introductory exercises
+  - numpy/pandas beginnings (/ similar stuff for R)
+- Profiling, debugging
+- A few more short exercises
+- I/O
+  - HDF5 / pytables
+  - sqlite
+  - csv
+- Even more exercises
 ## Day 2
+- Maybe move part of I/O from day 1 here?
 - Split-apply-combine
   - Motivation, why is this a common and useful workflow?
   - Running on a parallel batch system
@@ -58,7 +70,10 @@ The general idea is that we do the same workshop/session/lecture/whatever twice,
 - Visualization with matplotlib & ggplot
   - Seaborn could be interesting too (statistics-focused layer on top of matplotlib), but I have no personal experience of it.
   - For matplotlib could cover tricks like using latex for rendering math for axis labels etc.
-
+- Workflows for visualization
+  - repeatability is important!
+  - putting plotting stuff into scripts vs. redoing it
+  - using make for managing workflows
 
 # 3rd party resources for inspiration
 
