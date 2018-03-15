@@ -13,7 +13,7 @@ If this were a Python only course, jupyter notebooks would be an obvious choice?
 # Notes
 Key topics:
 * IO, data storage formats (local disks, scratch, ...)
-* Compariason of type of tools/libraries for different tasks
+* Comparison of type of tools/libraries for different tasks
 * Filesystems (what we have available)?
 * matplotlib/ggplot
 * Optimizing memory usage
@@ -33,6 +33,15 @@ Secondary topics:
 How much do we want to teach Hadleyverse stuff vs. out-of-the-box R stuff?
 
 - ggplot at least is IMHO quite a lot better than the built-in plotting and widely used.
+
+# Themes
+Unlike the outline, these are the big lessons people should learn via the things we teach.
+- use the right tools, data structures, and libraries
+- automation of workflows.  Don't do everything manually
+- use good file formats
+- good development environments, IDEs, ...
+- profiling (and less debugging)
+
 
 # Outline
 
