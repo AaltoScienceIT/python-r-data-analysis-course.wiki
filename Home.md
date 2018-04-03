@@ -84,14 +84,34 @@ The general idea is that we do the same workshop/session/lecture/whatever twice,
   - putting plotting stuff into scripts vs. redoing it
   - using make for managing workflows
 
+## Python course breakdown
+* Day 1
+  * 30 min: general course intro and Jupyter notebook intro
+  * 30 min: pandas intro, some puzzles.  Baby names example (from: pandas 100 puzzles)
+  * 30 min: advanced dataframe operations (PROFILING)
+  * 30 min: read data to pandas from sqlite (and other formats)
+  * 15 min: More about notebooks: publishing, version control, questions and so on.
+* Day 2: data handling
+  * 30 min: Split-apply-combine (DEBUGGING)
+  * 15 min: small vs large files: intro and a basic benchmarking
+  * 30 min: advanced storage formats: HDF5, sqlite, containers for machine learning, etc.
+  * 30 min: basic automation with makefiles
+* Day 3: visualization
+  * 10 min: Intro and video: some high level visualization motivation video (that describes the four(?) types of visual ways to represent data and what they are good for).
+  * 30 min: matplotlib basic concepts.  figures vs axes vs axis, object-orientedness, common arguments, direct API vs global-background API, etc.  Seaborn.  Graphics stack big picture: flexible and hard to use tools vs limited-purpose but easy to use tools.  Scriptability of graphics.
+  * ?? min: matplotlib/seaborn examples.
+  * (insert rest here)
+  * 30 min: interactive visualization with jupyter and widgets.
+
+
 # 3rd party resources for inspiration
+- https://www.machinelearningplus.com/101-numpy-exercises-python/
+- https://github.com/rougier/numpy-100/blob/master/100%20Numpy%20exercises.md (lots of overlap with first link above)
+- https://pandas.pydata.org/pandas-docs/stable/cookbook.html
+- https://github.com/ajcr/100-pandas-puzzles
+- https://github.com/guipsamora/pandas_exercises
 
-https://www.machinelearningplus.com/101-numpy-exercises-python/
-
-https://github.com/rougier/numpy-100/blob/master/100%20Numpy%20exercises.md (lots of overlap with first link above)
-
-https://pandas.pydata.org/pandas-docs/stable/cookbook.html
-
-https://github.com/ajcr/100-pandas-puzzles
-
-https://github.com/guipsamora/pandas_exercises
+# Dataset ideas
+- Ubuntu IRC logs - https://irclogs.ubuntu.com/ - mirror locally in advance
+- https://zenodo.org/record/1186215 - transport networks.  In sqlite3 format and others.
+- Iris dataset, http://scikit-learn.org/stable/auto_examples/datasets/plot_iris_dataset.html (famous example, used in some exercises)
