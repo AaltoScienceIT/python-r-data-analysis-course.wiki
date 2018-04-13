@@ -87,6 +87,8 @@ The general idea is that we do the same workshop/session/lecture/whatever twice,
 ## Python course breakdown
 * Day 1
   * 30 min: general course intro and Jupyter notebook intro
+  * 30 min: data types and numpy
+    * ufuncs, broadcasting, ...
   * 30 min: pandas intro, some puzzles.  Baby names example (from: pandas 100 puzzles)
   * 30 min: advanced dataframe operations (PROFILING)
   * 30 min: read data to pandas from sqlite (and other formats)
